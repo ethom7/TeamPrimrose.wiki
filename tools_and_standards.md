@@ -14,6 +14,11 @@
   - draw.io Diagrams
   - Microsoft Visio
 
+
+### Resources
+  - [Pro Git](https://progit2.s3.amazonaws.com/en/2016-03-22-f3531/progit-en.1084.pdf) second edition: Scott Chacon and Ben Straub
+
+
 ### Others
   - GitHub
     * Used for version control, issue tracking, workflow management
