@@ -4,23 +4,23 @@
 
 ### Introduction
 
-  #### 1.1 Scope of the Product
+#### 1.1 Scope of the Product
 
-  #### 1.2 Definitions, acronyms, and abbreviations
+#### 1.2 Definitions, acronyms, and abbreviations
 
-  #### 1.3 References
+#### 1.3 References
 
 ### General Description
 
-  #### 2.1 Product Perspective
+#### 2.1 Product Perspective
 
-  #### 2.2 Product Functions
+#### 2.2 Product Functions
 
-  #### 2.3 User Characteristics
+#### 2.3 User Characteristics
 
-  #### 2.4 General Constraints
+#### 2.4 General Constraints
 
-  #### 2.5 Assumptions and Dependencies
+#### 2.5 Assumptions and Dependencies
 
 ### Specific Requirements
 
