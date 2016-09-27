@@ -1,6 +1,6 @@
 # Scope Statement
 
-We are developing a software system for the enterprise realm that is optimized for Microsoft Windows 7. Its intent is to seek to unify a collection of disjoined technologies and add additional functionality for managing and conducting business in the 21st century. The server will implement a REST architecture that will operate over a network connection using Java. It will also include a graphical client interface to operate in a web browser.
+We are developing a software system for the enterprise realm that is optimized for Microsoft Windows 7. Its intent is to provide a cohesive solution in today's modern business environment for employer and employee management, workforce management capabilities, and inventory management. The software will operate over a network connection using the Java programming language to provide a JAX-RS Jersey RESTful service implementation that is published on a Tomcat server. The client side will be implemented with HTML, CSS, and JavaScript programming languages to operate in a web browser. The software will also provide user authentication and role authorization using both encryption and access control.
 
 The RESTful web service structure provides the following main benefits:
 
