@@ -31,6 +31,7 @@
  Our project will follow an incremental development process model. 
 
 ### Coding Standards
-
+Our project will adhere to the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html#s3.4.1-one-top-level-class) for source code as well as for Javadocs.
 
 ### Documentation Standards
+Documentation is to be maintained in Markdown language in our project's GitHub wiki. 
