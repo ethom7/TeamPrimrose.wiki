@@ -36,4 +36,10 @@ The client has currently separate systems for employee management, workforce and
 
 ## Specific Requirements
 
+  - User Authentication
+  - Role Authorization
+  - LDAP/Active Directory?
+  - Encryption SSL
+  - Access to system only available upon successful user authentication
+  - Service produces data in XML, JSON, and Plain text
 
