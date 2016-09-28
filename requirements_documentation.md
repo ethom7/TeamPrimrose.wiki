@@ -23,7 +23,10 @@ The software will provide user authentication for access control and enforce rol
 
 ### 2.1 Product Perspective
 
+The client has currently separate systems for employee management, workforce and time card management, and inventory management. They have a distributed workforce and there are numerous data streams due to their current solutions.  
+
 ### 2.2 Product Functions
+
 
 ### 2.3 User Characteristics
 
