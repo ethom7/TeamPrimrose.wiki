@@ -23,10 +23,11 @@ The software will provide user authentication for access control and enforce rol
 
 ### 2.1 Product Perspective
 
-The client has currently separate systems for employee management, workforce and time card management, and inventory management. They have a distributed workforce and there are numerous data streams due to their current solutions.  
+Company A has a distributed workforce that currently relies on multiple products to manage their employees and their data.  We bundle the most common together into one product to ease the burden of managing employees and allowing employees to have a better connection with their employer.
 
 ### 2.2 Product Functions
 
+The software product will provide Company A with an enterprise level solution for their distributed work force. It will provide all employees access to their employee information, their schedule and time off requests, and inventory systems. It will offer management employees access and administration to employee management, workforce management, and inventory management. 
 
 ### 2.3 User Characteristics
 
@@ -38,7 +39,6 @@ The client has currently separate systems for employee management, workforce and
 
   - User Authentication
   - Role Authorization
-  - LDAP/Active Directory?
   - Encryption SSL
   - Access to system only available upon successful user authentication
   - Service produces data in XML, JSON, and Plain text
