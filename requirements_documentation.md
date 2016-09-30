@@ -27,7 +27,7 @@ Company A has a distributed workforce that currently relies on multiple products
 
 ### 2.2 Product Functions
 
-The software product will provide Company A with an enterprise level solution for their distributed work force. It will provide all employees access to their employee information, their schedule and time off requests, and inventory systems. It will offer management employees access and administration to employee management, workforce management, and inventory management. 
+The software product will provide Company A with an enterprise level solution for their distributed work force. It will provide all employees access to view and update their employee information, their schedule and time off requests, and view summary reports and updates to the inventory for the locations they have been authorized for. It will offer management employees access and administration of employee information and reports, workforce scheduling and reports, and view full reports and make updates to the inventory of the locations they have been authorized for. 
 
 ### 2.3 User Characteristics
 
@@ -37,9 +37,4 @@ The software product will provide Company A with an enterprise level solution fo
 
 ## Specific Requirements
 
-  - User Authentication
-  - Role Authorization
-  - Encryption SSL
-  - Access to system only available upon successful user authentication
-  - Service produces data in XML, JSON, and Plain text
 
