@@ -46,4 +46,29 @@ End-users of the application will be employees of Company A at all levels within
 
 ## Specific Requirements
 
+### User Data
+
+1.0.0 The User data and Employee data are maintained in separate databases.
+
+1.0.0 The user is added to the database by administrator. 
+
+1.0.0 The user password must be a minimum 12 characters and have at least one of each of the following capital letter, lowercase letter, number, and special character.
+
+1.0.0 The user password must be reset every 90 days. 
+
+1.0.0 The username is to be derived from the first two letters of the first name and first six letters of the last name. Duplicates are assigned the first available successive number.
+
+### User Access and Authentication
+
+1.0.0 A username and password must be authenticated prior to application access. 
+
+1.0.0 Three unsuccessful attempts with an unknown username are recorded in an appropriate log.
+
+1.0.0 Three unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled for 15 minutes. Once disabled period has expired, three additional unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled until it can be reset by a manager or administrator.
+
+1.0.0 Access logs are maintained daily in full for 30 days at which point they are archived.
+
+### Application Specific
+
+
 
