@@ -35,8 +35,14 @@ The software product will provide Company A with an enterprise level solution fo
 End-users of the application will be employees of Company A at all levels within the company. Employees will be able to successfully use the application with a one hour training session.
 
 ### 2.4 General Constraints
+  - Must have network connectivity to use.
 
 ### 2.5 Assumptions and Dependencies
+  - JRE (Java SE Runtime Environment) 1.7 or higher [for server]
+  - Google Chrome Web Browser: version 53.0.2785 or higher
+    - Linux, OS X and Windows
+    - iOS 
+    - Android
 
 ## Specific Requirements
 
