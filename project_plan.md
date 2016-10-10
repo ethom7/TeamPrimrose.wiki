@@ -11,7 +11,7 @@
 - [X] Week 0: Group Introductions, Project Selection, and Begin Scope Statement. Until September 12, 2016
 - [X] Week 1: Scope Statement and Begin Project Plan. Until September 19, 2016
 - [X] Week 2: Project Plan and Begin Gathering Requirements. Until September 26, 2016
-- [ ] Week 3: Documented Requirements and Begin Designing the First Increment. Until October 3, 2016
+- [X] Week 3: Documented Requirements and Begin Designing the First Increment. Until October 3, 2016
 - [ ] Week 4: Design the First Increment and Begin Coding the First Increment. Until October 10, 2016
 - [ ] Week 5: Code the First Increment and Begin Testing the First Increment. Until October 17, 2016
 - [ ] Week 6: Test Results for the First Increment and Begin Designing the Second Increment. Until October 24, 2016
