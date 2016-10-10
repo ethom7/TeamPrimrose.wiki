@@ -23,6 +23,6 @@
 - [ ] Week 12: Contingent Week in the Event of Major Need. Until December 5, 2016
 
 ## Currently Working on
-  - Matthew Rhodes: Gantt Chart, Requirements Gathering
-  - Natasha Riggins: Reviewing Documentation, Requirements Gathering
-  - Evan Thompson: Requirements Gathering, Preparing/Research Architecture and Design
+  - Matthew Rhodes: Requirements Finishing, Design
+  - Natasha Riggins: Requirements Finishing, Design for UI
+  - Evan Thompson: Architecture and Design
