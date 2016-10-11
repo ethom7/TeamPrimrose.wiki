@@ -69,6 +69,6 @@ End-users of the application will be employees of Company A at all levels within
 1.0.8 Access logs are maintained daily in full for 30 days at which point they are archived.
 
 ### Application Specific
-1.0.9 
+1.0.9 Logs are kept for failed user access and changes made.
 
 
