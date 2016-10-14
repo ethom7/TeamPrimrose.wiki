@@ -17,6 +17,8 @@
 
 ### Resources
   - [Pro Git](https://progit2.s3.amazonaws.com/en/2016-03-22-f3531/progit-en.1084.pdf) second edition: Scott Chacon and Ben Straub
+  - [OpenAddresses](https://results.openaddresses.io) Test generation data for addresses
+  - [Quiet Affiliate Marketing](www.quietaffiliate.com/Files/CSV_Database_Of_First_And_Last_Names.zip) Test generation data for Names
 
 
 ### Others
