@@ -18,8 +18,10 @@ The software will provide user authentication for access control and enforce rol
 ### 1.2 Definitions, acronyms, and abbreviations
 
 ### 1.3 References
-  - [Ninja Framework](http://www.ninjaframework.org/)
-  - [Ninja Framework source code](https://github.com/ninjaframework/ninja)
+  - [Jackson](http://wiki.fasterxml.com/JacksonHome)
+  - [MongoDB Java Driver](http://mongodb.github.io/mongo-java-driver/?_ga=1.144004721.559630135.1474996639)
+  - [Jersey](https://jersey.java.net/)
+  - [Apache Maven](https://maven.apache.org/)
 
 ## General Description
 
