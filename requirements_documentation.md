@@ -56,19 +56,17 @@ End-users of the application will be employees of Company A at all levels within
 
 1.0.3 The user password must be reset every 90 days. 
 
-1.0.4 The username is to be derived from the first two letters of the first name and first six letters of the last name. Duplicates are assigned the first available successive number.
+1.0.4 The username is to be derived from the first two letters of the first name and first six letters of the last name. 
+
+1.0.5 Duplicates are assigned the first available successive number.
 
 ### User Access and Authentication
 
 1.0.5 A username and password must be authenticated prior to application access. 
 
-1.0.6 Three unsuccessful attempts with an unknown username are recorded in an appropriate log.
-
-1.0.7 Three unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled for 15 minutes. Once disabled period has expired, three additional unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled until it can be reset by a manager or administrator.
-
-1.0.8 Access logs are maintained daily in full for 30 days at which point they are archived.
+1.0.6 Access logs are maintained daily in full for 30 days at which point they are archived.
 
 ### Application Specific
-1.0.9 Logs are kept for failed user access and changes made.
+
 
 
