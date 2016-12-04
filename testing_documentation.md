@@ -33,5 +33,4 @@
 **Test Case #** | **Requirement Tested** | **Rationale** | **Input(s)** | **Expected Outputs** | **Passed** 
 --- | --- | --- | --- | --- | --- | 
 11 | ? | Testing the POST command | id 123456 givenName Oliver Thompson password TeamPrimrose!1 verificationPassword TeamPrimrose!1 URL: http://localhost:8080/user/userResources/create | User 123456 created | Yes
-12 | ? | Testing the POST command | id 12345 givenName Evan Thompson password TeamPrimrose@2 verificationPassword
-TeamPrimrose@2 URL: http://localhost:8080/user/userResources/create | User 12345 created | Yes
+12 | ? | Testing the POST command | id 12345 givenName Evan Thompson password TeamPrimrose@2 verificationPassword TeamPrimrose@2 URL: http://localhost:8080/user/userResources/create | User 12345 created | Yes
