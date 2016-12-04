@@ -52,11 +52,11 @@ The software will provide user authentication for access control and enforce rol
 * [Jersey-Server](https://mvnrepository.com/artifact/com.sun.jersey/jersey-server/1.19.2)
 * [Jersey-Core](https://mvnrepository.com/artifact/com.sun.jersey/jersey-core/1.19.2)
 * [Jersey-Servlet](https://mvnrepository.com/artifact/com.sun.jersey/jersey-servlet/1.19.2)
-- Joda Time 2.9.4
+  - Joda Time 2.9.4
 * [Joda-Time](https://mvnrepository.com/artifact/joda-time/joda-time/2.9.4)
 * [License](http://www.apache.org/licenses/LICENSE-2.0.txt)
 * [Documentation](http://www.joda.org/joda-time/)
-- JUnit 4.12
+  - JUnit 4.12
 * [Download and Install](https://github.com/junit-team/junit4/wiki/Download-and-Install)
 * [License](http://junit.org/junit4/license.html)
 * [Documentation](https://github.com/junit-team/junit4/wiki)
