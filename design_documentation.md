@@ -3,7 +3,7 @@
 ## Architecture Diagrams
 
 ### Three Tier Architecture Diagram
-![]( TeamPrimrose/static/resources/(Used) Three Tier Architecture Diagram.png )
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/(Used)%20Three%20Tier%20Architecture%20Diagram.png)
 
 ## Pseudocode
 
