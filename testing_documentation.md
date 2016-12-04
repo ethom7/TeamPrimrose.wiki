@@ -13,11 +13,12 @@
 
 **Test Case #** | **Requirement Tested** | **Rationale** | **Input(s)** | **Expected Outputs** | **Passed** 
 --- | --- | --- | --- | --- | --- | 
-4 | 4.4.0 | Testing the POST command for inventory, employees can update inventory for locations which they have been authorized for | _id 122
-proudctNumber ABC122
-itemDescription The Black Chair. Kind of cozy.
-itemCost 45.95
-itemPrice 99.94
-itemCount 8500
-URL:  http://localhost:8080/inventory/inventoryResources/create | Inventory 122 created | Yes
+4 | 4.4.0 | Testing the POST command for inventory, employees can update inventory for locations which they have been authorized for | _id 122 proudctNumber ABC122 itemDescription The Black Chair. Kind of cozy. itemCost 45.95 itemPrice 99.94 itemCount 8500 URL:  http://localhost:8080/inventory/inventoryResources/create | Inventory 122 created | Yes
+5 | 4.4.0 | Testing the DELETE command for inventory management | URL: http://localhost:8080/inventory/inventoryResources/delete/120 | Inventory item 120 has been deleted | Yes
+6 | 4.4.0 | Testing the GET command for inventory management, requesting plain text | URL: http://localhost:8080/inventory/inventoryResources/plain | [Inventory : {id : 125, productNumber : ABC125, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 126, productNumber : ABC126, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 124, productNumber : ABC124, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 123, productNumber : ABC123, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }] | Yes
+
+
+
+
+
 
