@@ -97,13 +97,40 @@ End-users of the application will be employees of Company A at all levels within
 
 1.0.5 Duplicates are assigned the first available successive number.
 
+
+
+1.0.0 The user is added to the database by an administrator.
+1.1.0 The user password must be a minimum 12 characters and have at least one of each of the following: capital letter, lowercase letter, number, and special character.
+1.2.0 The user password must be reset every 60 days.
+1.3.0 Duplicate usernames are assigned the first available successive number.
+
+
 ### User Access and Authentication
 
 1.0.5 A username and password must be authenticated prior to application access. 
 
 1.0.6 Access logs are maintained daily in full for 30 days at which point they are archived.
 
+
+2.0.0 Three unsuccessful attempts with an unknown username are recorded in an appropriate log.
+2.1.0 Three unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled for 15 minutes. Once disabled period has expired, three additional unsuccessful attempts with a known username is recorded in an appropriate log and access for username is disabled until it can be reset by a manager or administrator.
+2.2.0 Access logs are maintained daily in full for 30 days at which point they are archived.
+
+
 ### Application Specific
 
+3.0.0 Logs are kept for failed user access and changes made.
+
+### System Requirements
+
+4.0.0 An application that will perform on a company-provided tablet, phablet, smart phone, or computer that is OS independent (as they are able to choose from Apple or Android).
+
+4.1.0 Login to the application is restricted to current employees that have been setup within the authorized user database. 
+
+4.2.0 Employees are only able to view or make changes to their own information.
+
+4.3.0 Managers are only able to perform administrative tasks upon employees within their own chain of command.
+
+4.4.0 Employees are restricted to viewing summary reports or updating inventory for locations which they have been authorized for listed within the access control list.
 
 
