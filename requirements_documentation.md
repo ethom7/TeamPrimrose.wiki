@@ -22,10 +22,8 @@ The software will provide user authentication for access control and enforce rol
   - [MongoDB Java Driver](http://mongodb.github.io/mongo-java-driver/?_ga=1.144004721.559630135.1474996639)
   - [Jersey](https://jersey.java.net/)
   - [Apache Maven](https://maven.apache.org/)
-
-*
-* test reference 1
-
+  - [RESTful API - JAX-RS 2.0 API Specification (Rev a)](https://jax-rs-spec.java.net/nonav/2.0-rev-a/apidocs/index.html)
+  -
 
 ## General Description
 
