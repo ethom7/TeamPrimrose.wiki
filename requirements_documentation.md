@@ -85,15 +85,15 @@ End-users of the application will be employees of Company A at all levels within
 
 ### User Data
 
-1.1.0	The user is added to the database by an administrator
+1.0.0	The user is added to the database by an administrator
 
-1.2.0	The user password must be a minimum of 12 characters and have at least one of each of the following: capital letter, lowercase letter, number and special character
+1.1.0	The user password must be a minimum of 12 characters and have at least one of each of the following: capital letter, lowercase letter, number and special character
 
-1.3.0	The user password must be reset every 60 days
+1.2.0	The user password must be reset every 60 days
 
-1.4.0	The username is to be derived from the first two letters of the first name and first six letters of the last name and four random characters appended to the end
+1.3.0	The username is to be derived from the first two letters of the first name and first six letters of the last name and four random characters appended to the end
 
-1.5.0	Ensure that each username is unique
+1.4.0	Ensure that each username is unique
 
 
 
