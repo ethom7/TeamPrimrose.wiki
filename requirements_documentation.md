@@ -2,7 +2,7 @@
 
 ## Introduction
 
-### 1.1 Scope of the Product
+### 1.2 Scope of the Product
 
 We are developing a software system for the enterprise realm that is optimized for Microsoft Windows 7. Its intent is to provide a cohesive solution in today's modern business environment for employer and employee management, workforce management capabilities, and inventory management. The software will operate over a network connection using the Java programming language to provide a JAX-RS Jersey RESTful service implementation that is published on a Tomcat server. The client side will be implemented with HTML, CSS, and JavaScript programming languages to operate in a web browser. 
 
