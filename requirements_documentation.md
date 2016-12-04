@@ -36,6 +36,30 @@ The software will provide user authentication for access control and enforce rol
 * [Download](https://maven.apache.org/download.cgi)
 * [Install](https://maven.apache.org/install.html)
 * [Run](https://maven.apache.org/run.html)
+  - Apache Tomcat 9.0.0.M13
+* [Download](http://www-us.apache.org/dist/tomcat/tomcat-9/v9.0.0.M13/bin/apache-tomcat-9.0.0.M13-windows-x64.zip)
+* [Setup](http://tomcat.apache.org/tomcat-9.0-doc/setup.html#Windows)
+* [Documentation](http://tomcat.apache.org/tomcat-9.0-doc/index.html)
+  - FasterXML Jackson JSON Processor 2.8.3
+* [Licensing](http://wiki.fasterxml.com/JacksonLicensing)
+* [Jackson-Core](https://github.com/FasterXML/jackson-core)
+* [Jackson-Databind](https://github.com/FasterXML/jackson-databind)
+* [Jackson-Annotations](https://github.com/FasterXML/jackson-annotations)
+* [FAQ](https://github.com/FasterXML/jackson/wiki/FAQ)
+  - Jersey RESTful Web Services in Java 1.19.2
+* [License](https://jersey.java.net/license.html)
+* [Documentation](https://jersey.java.net/documentation/1.19/)
+* [Jersey-Server](https://mvnrepository.com/artifact/com.sun.jersey/jersey-server/1.19.2)
+* [Jersey-Core](https://mvnrepository.com/artifact/com.sun.jersey/jersey-core/1.19.2)
+* [Jersey-Servlet](https://mvnrepository.com/artifact/com.sun.jersey/jersey-servlet/1.19.2)
+- Joda Time 2.9.4
+* [Joda-Time](https://mvnrepository.com/artifact/joda-time/joda-time/2.9.4)
+* [License](http://www.apache.org/licenses/LICENSE-2.0.txt)
+* [Documentation](http://www.joda.org/joda-time/)
+- JUnit 4.12
+* [Download and Install](https://github.com/junit-team/junit4/wiki/Download-and-Install)
+* [License](http://junit.org/junit4/license.html)
+* [Documentation](https://github.com/junit-team/junit4/wiki)
 
 
 ## General Description
