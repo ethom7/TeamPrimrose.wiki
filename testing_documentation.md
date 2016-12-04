@@ -16,7 +16,17 @@
 4 | 4.4.0 | Testing the POST command for inventory, employees can update inventory for locations which they have been authorized for | _id 122 proudctNumber ABC122 itemDescription The Black Chair. Kind of cozy. itemCost 45.95 itemPrice 99.94 itemCount 8500 URL:  http://localhost:8080/inventory/inventoryResources/create | Inventory 122 created | Yes
 5 | 4.4.0 | Testing the DELETE command for inventory management | URL: http://localhost:8080/inventory/inventoryResources/delete/120 | Inventory item 120 has been deleted | Yes
 6 | 4.4.0 | Testing the GET command for inventory management, requesting plain text | URL: http://localhost:8080/inventory/inventoryResources/plain | [Inventory : {id : 125, productNumber : ABC125, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 126, productNumber : ABC126, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 124, productNumber : ABC124, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }, Inventory : {id : 123, productNumber : ABC123, itemDescription : The Grey Chair. Super cozy., itemCost : 45.99, itemPrice : 109.95, itemCount : 2500 }] | Yes
+7 | 4.4.0 | Testing the GET command for inventory management, requesting JSON data | URL: http://localhost:8080/inventory/inventoryResources/json/123 | {id: 123 _id: null productNumber: “ABC123” itemDescription: “The Grey Chair. Super Cozy” itemCost: 45.99 itemPrice: 109.95 itemCount: 2500 } | Yes
+8 | 4.4.0 | Testing the GET command for inventory management, requesting JSON data for invalid id | URL: http://localhost:8080/inventory/inventoryResources/json/128 | 128 is a bad ID. | Yes
+9 | 4.4.0 | Testing the PUT command for inventory management | id 123 productNumber ABC123 itemDescription The Grey Chair. Extremely cozy. itemCost 4.99 itemPrice 108.95 itemCount 12353 | Update has been made | Yes
 
+
+##Client Testing 
+
+
+
+
+ 
 
 
 
