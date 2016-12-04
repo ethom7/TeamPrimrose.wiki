@@ -37,6 +37,26 @@
 TeamPrimrose@2 URL: http://localhost:8080/user/userResources/create | User 12345 created | Yes
 13 | ? | Testing the POST command | id 123 givenName Amanda Thompson password TeamPrimrose#3 verificationPassword TeamPrimrose#3 URL: http://localhost:8080/user/userResources/create | User 123 created | Yes
 14 | ? | Testing the GET command, requesting plain text | URL: http://localhost:8080/user/userResources/plain | [User : {id : 123456, givenName : Oliver Thompson, userName : olthomps, password : $2a$10$vg9nHOlyXmr6jZs6AuTgmuiwNGPm.gqVgCJdmf.QxQLi5ZU0fI1zO, emailAddress : olthomps@companya.com, passwordExpiration : Sun Jan 01 16:49:46 CST 2017, activeUser=true }, User : {id : 12345, givenName : Evan Thompson, userName : evthomps, password : $2a$10$n5acgp53Euo3ByyauiMBquwfSyYAFVvar4mJOAiRIumFg4oGma3dq, emailAddress : evthomps@companya.com, passwordExpiration : Sun Jan 01 16:49:46 CST 2017, activeUser=true }, User : {id : 123, givenName : Amanda Thompson, userName : amthomps, password : $2a$10$PeZO9BTiyhmjoFregRg1G.zPquqqYhLg3kD0JNhqsvb2XNi2UD5fa, emailAddress : amthomps@companya.com, passwordExpiration : Sun Jan 01 16:49:46 CST 2017, activeUser=true }] | Yes
+15 | ? | Testing the GET command, requesting JSON data | URL: http://localhost:8080/user/userResources/json | [3] 0:  {id: 123456 _id: null givenName: "Oliver Thompson" userName: "olthomps" password:  "$2a$10$vg9nHOlyXmr6jZs6AuTgmuiwNGPm.gqVgCJdmf.QxQLi5ZU0fI1zO" emailAddress: "olthomps@companya.com" passwordExpiration: 1483311017631 activeUser: true } - 1:  {id: 12345 _id: null givenName: "Evan Thompson" userName: "evthomps" password: "$2a$10$n5acgp53Euo3ByyauiMBquwfSyYAFVvar4mJOAiRIumFg4oGma3dq" emailAddress: evthomps@companya.com"
+passwordExpiration: 1483311017631 activeUser: true } - 2:  {id: 123 _id: null givenName: "Amanda Thompson" userName: "amthomps" password: "$2a$10$PeZO9BTiyhmjoFregRg1G.zPquqqYhLg3kD0JNhqsvb2XNi2UD5fa" emailAddress: amthomps@companya.com"
+passwordExpiration: 1483311017631 activeUser: true } | Yes
+16 | ? | Testing the GET command, requesting JSON | URL: http://localhost:8080/user/userResources/json/123 | {id: 123 _id: null givenName: "Amanda Thompson" userName: "amthomps" password:  "$2a$10$PeZO9BTiyhmjoFregRg1G.zPquqqYhLg3kD0JNhqsvb2XNi2UD5fa" emailAddress: "amthomps@companya.com" 
+passwordExpiration: 1483311041296 activeUser: true } | Yes
+17 | ? | Testing the PUT command | id 123  username amthomps password TeamPrimrose$4 verificationPassword TeamPrimrose$4
+activeUser true URL: http://localhost:8080/user/userResources/update | Update has been made | Yes
+18 | ? | Testing the DELETE command | URL: http://localhost:8080/user/userResources/delete/123 | User 123 has been deleted | Yes
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
