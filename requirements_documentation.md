@@ -30,6 +30,12 @@ The software will provide user authentication for access control and enforce rol
 * [References](http://mongodb.github.io/mongo-java-driver/3.3/)
 * [Source](https://github.com/mongodb/mongo-java-driver)
   - MongoDB Community Server 3.2.10
+* [Download](https://www.mongodb.com/dr/fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-3.2.10-signed.msi/download)
+* [MongoDB 3.2 Manual](https://docs.mongodb.com/manual/)
+  - Apache Maven 3.3.9
+* [Download](https://maven.apache.org/download.cgi)
+* [Install](https://maven.apache.org/install.html)
+* [Run](https://maven.apache.org/run.html)
 
 
 ## General Description
