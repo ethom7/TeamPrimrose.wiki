@@ -26,6 +26,10 @@ The software will provide user authentication for access control and enforce rol
   - [JBCrypt/BCrypt Java Password Hashing Algorithm](http://www.mindrot.org/projects/jBCrypt/)
 * [License](http://www.mindrot.org/files/jBCrypt/LICENSE)
   - MongoDB Java Driver 3.3.0
+* [API](http://api.mongodb.com/java/3.3/)
+* [References](http://mongodb.github.io/mongo-java-driver/3.3/)
+* [Source](https://github.com/mongodb/mongo-java-driver)
+  - MongoDB Community Server 3.2.10
 
 
 ## General Description
