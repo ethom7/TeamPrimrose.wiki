@@ -12,7 +12,7 @@
 #### Final UML Diagram
 ![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Final%20UML.png)
 
-#### REST Navigation Diagram
+### REST Navigation Diagram
 ![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Navigation%20Diagram.png)
 
 ## Pseudocode
