@@ -23,7 +23,7 @@ The software will provide user authentication for access control and enforce rol
   - [Jersey](https://jersey.java.net/)
   - [Apache Maven](https://maven.apache.org/)
   - [RESTful API - JAX-RS 2.0 API Specification (Rev a)](https://jax-rs-spec.java.net/nonav/2.0-rev-a/apidocs/index.html)
-*[JBCrypt/BCrypt Java Password Hashing Algorithm](http://www.mindrot.org/projects/jBCrypt/)
+  -[JBCrypt/BCrypt Java Password Hashing Algorithm](http://www.mindrot.org/projects/jBCrypt/)
 * [License](http://www.mindrot.org/files/jBCrypt/LICENSE)
 
 ## General Description
