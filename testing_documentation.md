@@ -1,4 +1,6 @@
 # Testing Documentation
 
-**Test Case #** | **Requirement Tested** | **Rationale** | **Input(s)** | **Expected Outputs** | **Passed** |
+**Test Case #** | **Requirement Tested** | **Rationale** | **Input(s)** | **Expected Outputs** | **Passed** 
 --- | --- | --- | --- | --- | --- | 
+1 | 1.0.0 | givenName is used to generate username.  Must be at least 8 letters long, with 2 from the first name and 6 from the last.  Test file contains "Brent Edmund Ho" last name less than 6 and first name plus last name less than 8.  Also contains "Li Shakita Piermatteo" where first name is not long enough | 500 entry .csv file as described to the left | Error free operation with username generated properly.  End message should result in "Users/employees have been added to the database" | Yes |
+2 | 1.0.0| Stress testing MongoDB and program execution time with gradually more entries per .csv file | 5000 entry .csv file as described above | Error free operation with username generated properly.  End message should result in "Users/employees have been added to the database" | Yes, program execution time in 523 seconds
