@@ -2,6 +2,9 @@
 
 ## Architecture Diagrams
 
+### Three Tier Architecture Diagram
+![]( TeamPrimrose/static/resources/(Used) Three Tier Architecture Diagram.png )
+
 ## Pseudocode
 
 ### Password Validation
