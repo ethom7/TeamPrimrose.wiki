@@ -5,6 +5,13 @@
 ### Three Tier Architecture Diagram
 ![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/(Used)%20Three%20Tier%20Architecture%20Diagram.png)
 
+### UML Diagrams
+#### Early UML Diagram
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Early%20UML.png)
+
+#### Final UML Diagram
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Final%20UML.png)
+
 ## Pseudocode
 
 ### Password Validation
