@@ -89,7 +89,29 @@ To connect to MongoDB through the mongo.exe shell, open another Command Prompt.
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongo.exe`
 
 ####Configure a Windows Service for MongoDB Community Edition
+    1. Open an Administrator command prompt
+Press the Win key, type cmd.exe, and press Ctrl + Shift + Enter to run the Command Prompt as Administrator. Execute the remaining steps from the Administrator command prompt.
 
+    2. Create directories 
+Create directories for your database and log files:
+
+`	mkdir c:\data\db
+	mkdir c:\data\log
+`
+
+    3. Create a configuration file
+Create a configuration file. The file must set systemLog.path. Include additional configuration options as appropriate.  For example, create a file at C:\Program Files\MongoDB\Server\3.2\mongod.cfg that specifies both systemLog.path and storage.dbPath:
+
+`	systemLog:
+    		destination: file
+    		path: c:\data\log\mongod.log
+	storage:
+		dbPath: c:\data\db
+`
+
+    4. Install the MongoDB service
+_Important: Run all of the following commands in Command Prompt with Administrative Privileges._
+Install the MongoDB service by starting mongod.exe with the --install option and the -config option to specify the previously created configuration file. 
 
 
 
