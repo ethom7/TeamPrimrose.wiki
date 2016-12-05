@@ -88,6 +88,8 @@ To connect to MongoDB through the mongo.exe shell, open another Command Prompt.
 
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongo.exe`
 
+
+
 ####Configure a Windows Service for MongoDB Community Edition
 * **Open an Administrator command prompt**
 
