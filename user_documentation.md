@@ -116,6 +116,26 @@ Create a configuration file. The file must set systemLog.path. Include additiona
 _Important: Run all of the following commands in Command Prompt with Administrative Privileges._
 Install the MongoDB service by starting mongod.exe with the --install option and the -config option to specify the previously created configuration file. 
 
+`"C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe" --config `
+
+`"C:\Program Files\MongoDB\Server\3.2\mongod.cfg" –install`
+
+To use an alternate dbpath, specify the path in the configuration file (e.g. C:\mongodb\mongod.cfg) or on the command line with the --dbpath option.  If needed, you can install services for multiple instances of mongod.exe or mongos.exe. Install each service with a unique --serviceName and --serviceDisplayName. Use multiple instances only when sufficient system resources exist and your system design requires it.
+
+    5. Start the MongoDB service
+
+`net start MongoDB`
+
+    6. Stop or remove the MongoDB service as needed
+To stop the MongoDB service, use the following command:
+
+`net stop MongoDB`
+
+To remove the MongoDB service, use the following command:
+
+`“C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe” –-remove`
+
+####Setting up User Authentication
 
 
 ### System Requirements
