@@ -89,17 +89,17 @@ To connect to MongoDB through the mongo.exe shell, open another Command Prompt.
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongo.exe`
 
 ####Configure a Windows Service for MongoDB Community Edition
-    1. Open an Administrator command prompt
+* **Open an Administrator command prompt**
 Press the Win key, type cmd.exe, and press Ctrl + Shift + Enter to run the Command Prompt as Administrator. Execute the remaining steps from the Administrator command prompt.
 
-    2. Create directories 
+* **Create directories** 
 Create directories for your database and log files:
 
 `mkdir c:\data\db`
 
 `mkdir c:\data\log`
 
-    3. Create a configuration file
+* **Create a configuration file**
 Create a configuration file. The file must set systemLog.path. Include additional configuration options as appropriate.  For example, create a file at C:\Program Files\MongoDB\Server\3.2\mongod.cfg that specifies both systemLog.path and storage.dbPath:
 
 `systemLog:`
@@ -112,7 +112,7 @@ Create a configuration file. The file must set systemLog.path. Include additiona
 
 `dbPath: c:\data\db`
 
-    4. Install the MongoDB service
+* **Install the MongoDB service**
 _Important: Run all of the following commands in Command Prompt with Administrative Privileges._
 Install the MongoDB service by starting mongod.exe with the --install option and the -config option to specify the previously created configuration file. 
 
@@ -122,11 +122,11 @@ Install the MongoDB service by starting mongod.exe with the --install option and
 
 To use an alternate dbpath, specify the path in the configuration file (e.g. C:\mongodb\mongod.cfg) or on the command line with the --dbpath option.  If needed, you can install services for multiple instances of mongod.exe or mongos.exe. Install each service with a unique --serviceName and --serviceDisplayName. Use multiple instances only when sufficient system resources exist and your system design requires it.
 
-    5. Start the MongoDB service
+* **Start the MongoDB service**
 
 `net start MongoDB`
 
-    6. Stop or remove the MongoDB service as needed
+* **Stop or remove the MongoDB service as needed**
 To stop the MongoDB service, use the following command:
 
 `net stop MongoDB`
@@ -139,15 +139,15 @@ To remove the MongoDB service, use the following command:
 The configuration file for MongoDB is located at “/mongodb.conf”.  By default, authentication is disabled when auth is commented out or not explicitly defined.  To take advantage of MongoDB’s internal authentication capabilities, uncomment the auth option by removing the # at the beginning of the line and set the value to true.
 
 If you enable authentication, create a user administrator with credentials for use on the database.
-    1. Run the mongo command to open the shell:
+* **Run the mongo command to open the shell:**
 
 `mongo`
 
-    2. By default, MongoDB connects to a database called test.  Before adding any users, create a database to store user data for authentication:
+* **By default, MongoDB connects to a database called test.  Before adding any users, create a database to store user data for authentication:**
 
 `use admin`
 
-    3.  Use the following command to create an administrative user with the ability to create other users on any database.  For security, change mongo-admin and password to something secure.
+* **Use the following command to create an administrative user with the ability to create other users on any database.  For security, change mongo-admin and password to something secure.**
 
 `db.createUser({user:”mongo-admin”, pwd: “password”, roles:[{role:”userAdminAnyDatabase”,db: “admin”}]})`
 
@@ -157,23 +157,23 @@ Keep these credentials in a safe place for future reference.  The output will di
 `"user" : "mongo-admin",`
 `"roles" : [{"role": "userAdminAnyDatabase", "db" : "admin" }]}'
 
-    4. Exit the mongo shell
+* **Exit the mongo shell**
 
 `quit()`
 
-    5.  Test your connection to MongoDB with the credentials created in Step 3, using the admin database for authentication: 
+* **Test your connection to MongoDB with the credentials created in Step 3, using the admin database for authentication:** 
 
 `Mongo –u mongo-admin –p –-authenticationDatabase admin`
 
 The -u and -p --authenticationDatabase options in the above command are required in order to authenticate connections to the shell. Without authentication, the MongoDB shell can be accessed, but it will not allow connections to databases.  The mongo-admin user created in Step 3 is purely administrative based on the roles specified. It is defined as a user administrator for all databases, but does not have any database permissions itself. You may use it to create additional users and define their roles. If you are using multiple applications with MongoDB, set up different users with custom permissions for their corresponding databases.
 
-    6. As the mongo-admin user, create a new database to store regular user data for authentication.  The following example calls it user-data:
+* **As the mongo-admin user, create a new database to store regular user data for authentication.  The following example calls it user-data:**
 
 `use user-data'
 
 Permissions for different databases are handled in separate roles objects.  The example in Step 7 creates the user, example-user, with read-only permissions for the user-data database.
 
-   7. Create a new, non-administrative user to enter test data.  Change both example-user and password to something relevant and secure.
+* **Create a new, non-administrative user to enter test data.  Change both example-user and password to something relevant and secure.**
 
 `db.createUser({user: "example-user", pwd: "password", roles:[{role: "read", db: "user-data"}, {role:"readWrite", db: "example-db"}]})`
 
