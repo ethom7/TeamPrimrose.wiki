@@ -103,10 +103,14 @@ Create directories for your database and log files:
 Create a configuration file. The file must set systemLog.path. Include additional configuration options as appropriate.  For example, create a file at C:\Program Files\MongoDB\Server\3.2\mongod.cfg that specifies both systemLog.path and storage.dbPath:
 
 `systemLog:`
-    `destination: file`
-    `path: c:\data\log\mongod.log`
+
+`destination: file`
+
+`path: c:\data\log\mongod.log`
+
 `storage:`
-    `dbPath: c:\data\db`
+
+`dbPath: c:\data\db`
 
     4. Install the MongoDB service
 _Important: Run all of the following commands in Command Prompt with Administrative Privileges._
