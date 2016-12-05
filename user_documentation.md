@@ -95,10 +95,9 @@ Press the Win key, type cmd.exe, and press Ctrl + Shift + Enter to run the Comma
     2. Create directories 
 Create directories for your database and log files:
 
-`	mkdir c:\data\db
+`mkdir c:\data\db`
 
-	mkdir c:\data\log
-`
+`mkdir c:\data\log`
 
     3. Create a configuration file
 Create a configuration file. The file must set systemLog.path. Include additional configuration options as appropriate.  For example, create a file at C:\Program Files\MongoDB\Server\3.2\mongod.cfg that specifies both systemLog.path and storage.dbPath:
