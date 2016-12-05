@@ -117,7 +117,9 @@ Create a configuration file. The file must set systemLog.path. Include additiona
 `dbPath: c:\data\db`
 
 * **Install the MongoDB service**
+
 _Important: Run all of the following commands in Command Prompt with Administrative Privileges._
+
 Install the MongoDB service by starting mongod.exe with the --install option and the -config option to specify the previously created configuration file. 
 
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe" --config `
