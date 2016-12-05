@@ -96,6 +96,7 @@ Press the Win key, type cmd.exe, and press Ctrl + Shift + Enter to run the Comma
 Create directories for your database and log files:
 
 `	mkdir c:\data\db
+
 	mkdir c:\data\log
 `
 
