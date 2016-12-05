@@ -71,6 +71,7 @@ If your path includes spaces, enclose the entire path in double quotes, for exam
 `“C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe” –dbpath “d:\test\mongo db data”`
 
 2.	Start MongoDB
+
 To start MongoDB, run mongod.exe. For example, from the Command Prompt:
 
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe"`
@@ -80,6 +81,7 @@ This starts the main MongoDB database process. The waiting for connections messa
 Depending on the security level of your system, Windows may pop up a Security Alert dialog box about blocking “some features” of C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe from communicating on networks. All users should select Private Networks, such as my home or work network and click Allow access. 
 
 3.	Connect to MongoDB
+
 To connect to MongoDB through the mongo.exe shell, open another Command Prompt.
 
 `"C:\Program Files\MongoDB\Server\3.2\bin\mongo.exe`
