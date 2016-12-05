@@ -101,10 +101,9 @@ End-users of the application will be employees of Company A at all levels within
 
 2.0.0	A username and password must be authenticated prior to application access.
 
-2.1.0 	Access logs are maintained daily in full for 30 days at which point they are archived.
+2.1.0 	Access logs are maintained in perpetuity in an access log database as an archive.  
 
-2.2.0  	Three unsuccessful attempts with an unknown username are recorded in an appropriate log
-
+2.2.0 Every login attempt is recorded in a log as an archive. 
 
 
 ### Application Specific
