@@ -72,7 +72,7 @@ If your path includes spaces, enclose the entire path in double quotes, for exam
 
 `“C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe” –dbpath “d:\test\mongo db data”`
 
-    2. Start MongoDB
+2.    Start MongoDB
 
 To start MongoDB, run mongod.exe. For example, from the Command Prompt:
 
