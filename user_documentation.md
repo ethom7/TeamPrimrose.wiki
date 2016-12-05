@@ -57,7 +57,8 @@ In order to setup MongoDB you will need to first visit the [official website.](h
 From the version dropdown selection, select “Windows Server 2008 R2 64-bit and later, with SLL support x64” and click on the download button and save the file to your computer. Run the installer, accepting the license agreement and selecting your preferred installation directory and complete the installation by clicking the Finish button.  
 
 ####Run MongoDB Community Edition
-1.	Set up the MongoDB environment
+1. Set up the MongoDB environment
+
 MongoDB requires a data directory to store all data.  MongoDB’s default data directory path is \data\db.  Create this folder using the following commands from a Command Prompt:
 
 `md \data\db`
@@ -69,8 +70,7 @@ You can specify an alternate path for data files using the –dbpath option to m
 If your path includes spaces, enclose the entire path in double quotes, for example:
 
 `“C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe” –dbpath “d:\test\mongo db data”`
-
-2.	Start MongoDB
+2.  Start MongoDB
 
 To start MongoDB, run mongod.exe. For example, from the Command Prompt:
 
