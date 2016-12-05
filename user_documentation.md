@@ -4,8 +4,9 @@
 ###Using the Admin Tool
 ####Check and Install Required Dependencies
 The Primrose application requires the following before running:
-•	Java JDK 1.8+
-•	Github access to clone repository
+* Java JDK 1.8+
+* Github access to clone repository
+
 Assuming that Java is installed and properly configured on your system, the User’s Manual will detail how to run the application from an IDE, in this case Eclipse Mars.  Future versions of Eclipse should be similar enough to follow along.  
 
 ####Clone Source Repository
