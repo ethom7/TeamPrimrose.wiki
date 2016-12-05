@@ -1,6 +1,81 @@
 # User Documentation
 
 ## User's Manual
+###Using the Admin Tool
+####Check and Install Required Dependencies
+The Primrose application requires the following before running:
+•	Java JDK 1.8+
+•	Github access to clone repository
+Assuming that Java is installed and properly configured on your system, the User’s Manual will detail how to run the application from an IDE, in this case Eclipse Mars.  Future versions of Eclipse should be similar enough to follow along.  
+
+####Clone Source Repository
+The first step to running the Primrose application is to open your preferred browser and navigate to the following link: [https://github.com/ethom7/TeamPrimrose ](https://github.com/ethom7/TeamPrimrose )
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%201.png)
+
+From this screen click on the green button labeled, “Clone or download”, select “Download ZIP” and save the file to your computer.  
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%202.png)
+
+Extract your downloaded ZIP folder to a directory of your choosing.  For convenience sake, I will extract to the Desktop.  
+
+####Importing into Eclipse
+Open your Eclipse IDE and click File, Import.
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%203.png)
+
+On the popup window, open the Maven dropdown box and select “Existing Maven Projects” and 
+click Next. 
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%204.png)
+
+On the following window at the top right, click the Browse button and find the directory where you unzipped your downloaded file from the previous section.  Your screen should look similar to the following:
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%205.png)
+
+Click Finish, and you should see the projects listed in the left panel in your Package Explorer window.  
+
+####Running the Admin Tool
+
+**Note: this steps assumes you have completed the installation instructions for Maven, listed below.  If you have not, please complete those steps before proceeding.**
+
+Click on the adminTool project in your Package Explorer, right click and move over Run As.
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%206.png)
+
+Selection “5 Maven build” and in the new popup window, in the “Goals” text box, enter the command:
+
+`clean install`
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%207.png)
+
+Click Apply, followed by Run.  The Console window will begin displaying information.  Wait for the build to complete as denoted by a “Build Success” display.  
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%208.png)
+
+Now, right click again on adminTool in your package explorer, Run As, and select, “2 Java Application”.  A prompt may ask you to Select Java Application recommending App –companyA.  Select this and click Ok.  
+You may now follow to onscreen prompts allowing you to 
+
+1. Load users from .csv file
+2. Set a user as inactive
+3. Load inventory from .csv file
+0. Exit
+
+###Accessing the Client
+
+Open your preferred browser and navigate to: [136.63.234.214:5926/client/](136.63.234.214:5926/client/)
+
+An authorized username/password combination is required to access the client such as
+
+    username: rosbeahnz398
+    password: TeamPrimrose!1
+
+Enter the credentials and click Submit in the lower left corner.  You will be presented with the landing page allowing you to view and edit user, employee, manager or inventory information, each under their respective buttons.
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Manual%209.png)
+
+When you are finished using the Primrose application, click Logout at the upper right corner of your screen.  
+
 
 
 ## Installation Instructions
