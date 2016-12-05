@@ -35,6 +35,19 @@ Fourth, you will need to append the Maven bin folder - %M2_HOME%\bin.  Click on 
 
 The last step is to verify everything has been set up correctly.  Open the command prompt and run the command, “mvn –version” without the quotes.  The current Maven version will be displayed if configured correctly.  
 
+
+###Advanced REST Client Extension for Chrome
+First open your Google Chrome browser and click Apps in the upper left hand corner.
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Chrome%20setup%201.png)
+Next click on the Web Store tab 
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Chrome%20setup%202.png)
+In the search bar on the top left, search for, “advanced rest client”.  Click “Add to Chrome” for the extension by Nir pictured as follows:
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Chrome%20setup%204.png)
+A new window will pop up and once again click, “add to chrome”.  You should be met with the following screen:
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Chrome%20setup%205.png)
+Once you click “Add Extension” in the above dialog box, the extension will be successfully added to Google Chrome.  
+
+
 ### System Requirements
 
 ### Installation Instructions
