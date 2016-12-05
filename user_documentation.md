@@ -176,7 +176,7 @@ The -u and -p --authenticationDatabase options in the above command are required
 
 * **As the mongo-admin user, create a new database to store regular user data for authentication.  The following example calls it user-data:**
 
-`use user-data'
+`use user-data`
 
 Permissions for different databases are handled in separate roles objects.  The example in Step 7 creates the user, example-user, with read-only permissions for the user-data database.
 
