@@ -103,6 +103,7 @@ Create directories for your database and log files:
 `mkdir c:\data\log`
 
 * **Create a configuration file**
+
 Create a configuration file. The file must set systemLog.path. Include additional configuration options as appropriate.  For example, create a file at C:\Program Files\MongoDB\Server\3.2\mongod.cfg that specifies both systemLog.path and storage.dbPath:
 
 `systemLog:`
