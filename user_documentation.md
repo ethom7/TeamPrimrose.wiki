@@ -58,7 +58,7 @@ From the version dropdown selection, select “Windows Server 2008 R2 64-bit and
 
 ####Run MongoDB Community Edition
 
-    1. Set up the MongoDB environment
+1.    Set up the MongoDB environment
 
 MongoDB requires a data directory to store all data.  MongoDB’s default data directory path is \data\db.  Create this folder using the following commands from a Command Prompt:
 
