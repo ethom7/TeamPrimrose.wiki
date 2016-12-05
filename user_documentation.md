@@ -90,6 +90,7 @@ To connect to MongoDB through the mongo.exe shell, open another Command Prompt.
 
 ####Configure a Windows Service for MongoDB Community Edition
 * **Open an Administrator command prompt**
+
 Press the Win key, type cmd.exe, and press Ctrl + Shift + Enter to run the Command Prompt as Administrator. Execute the remaining steps from the Administrator command prompt.
 
 * **Create directories** 
