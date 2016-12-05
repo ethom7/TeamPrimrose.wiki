@@ -188,13 +188,3 @@ To create additional users, repeat Steps 6 and 7 as the administrative user, cre
 
 
 ###Setup for Robomongo
-
-
-
-### System Requirements
-
-
-
-### Any known issues that might affect installation or use
-
-### Installation Troubleshooting
