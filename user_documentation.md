@@ -49,6 +49,55 @@ Once you click “Add Extension” in the above dialog box, the extension will b
 
 
 ###Tomcat Setup
+Overview: In order to setup Tomcat you will need to ensure JDK is installed, that your JAVA_HOME environment variable is setup and unzip tomcat to your desired directory.  
+
+####Installing Tomcat
+First, visit the [official website ](http://tomcat.apache.org/) for Apache Tomcat. On the left panel under Download, select your version of Tomcat you wish to install. 
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Tomcat%20setup%201.png)
+
+Choose the zip download in the Cores section:
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Tomcat%20setup%202.png)
+
+Download the zip file and unzip it to your preferred directory.  At this time, Tomcat is installed but configuration is still required.  
+
+####Configuring Tomcat
+Second, you will need to ensure you have JDK installed and that your JAVA_HOME environment variable is set.  If you already confirmed this for the Maven installation, you may skip this step.  Otherwise, a quick recap of how to check your environment variables is as follows:
+
+1. From the desktop, right click the Computer icon
+2. Choose Properties from the context menu
+3. Click the Advanced system settings links
+4. Click Environment Variables.  In the section System Variables, find the JAVA_HOME environment variable if it exists.  
+5. If the variable does not exists click New and in the Edit System Variable (or New System Variable) window, specify the value of the JAVA_HOME environment variable.  The value is the path to the directory where JDK is installed (such as C:\Program Files\Java\jdk1.8.0). Click OK to accept all changes. 
+
+Following the same steps as above, ensure that JAVA_JRE environment variable is also set to the directory where it is installed (such as C:\Program Files\Java\jre8).
+
+Tomcat configuration files are in the folder “conf”.  By default Tomcat has configured TCP port as 8080 but if you wish to change this, open the server.xml file and change the port in the connector element.  
+
+Next, you must configure running default servlets by opening the web.xml file.  Find the section on servlet and change the listings parameter from false to true as pictured below:
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Tomcat%20setup%203.png)
+
+Save your changes to the file once you are finished.  
+
+####Start Tomcat Server
+
+Open a command prompt and navigate to the bin folder in your installed Tomcat directory (for example D:\Tomcat\bin).  Enter the command:
+
+`startup`
+
+This starts the Tomcat server.  Your default browser may open, if not you will need to open it now.  Navigate to http://locacalhost:#### where #### is the port number you configured in the conf file (default is 8080).  A screen will display informing you that you have successfully set up and configured Tomcat. 
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Tomcat%20setup%204.png)
+
+####Stop Tomcat Server
+
+Open a command prompt and navigate to the bin folder in your installed Tomcat directory (for example D:\Tomcat\bin). Enter the command:
+
+`shutdown`
+
+This will stop the Tomcat server. 
 
 
 ###Setup for MongoDB
