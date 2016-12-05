@@ -48,9 +48,23 @@ A new window will pop up and once again click, “add to chrome”.  You should 
 Once you click “Add Extension” in the above dialog box, the extension will be successfully added to Google Chrome.  
 
 
+###Tomcat Setup
+
+
+###Setup for MongoDB
+In order to setup MongoDB you will need to first visit the [official website.](https://www.mongodb.com/download-center#community)
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Mongo%20setup%201.png)
+From the version dropdown selection, select “Windows Server 2008 R2 64-bit and later, with SLL support x64” and click on the download button and save the file to your computer. Run the installer, accepting the license agreement and selecting your preferred installation directory and complete the installation by clicking the Finish button.  
+
+####Run MongoDB Community Edition
+1.	Set up the MongoDB environment
+MongoDB requires a data directory to store all data.  MongoDB’s default data directory path is \data\db.  Create this folder using the following commands from a Command Prompt
+`md \data\db`
+
+
 ### System Requirements
 
-### Installation Instructions
+
 
 ### Any known issues that might affect installation or use
 
