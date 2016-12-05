@@ -136,6 +136,52 @@ To remove the MongoDB service, use the following command:
 `“C:\Program Files\MongoDB\Server\3.2\bin\mongod.exe” –-remove`
 
 ####Setting up User Authentication
+The configuration file for MongoDB is located at “/mongodb.conf”.  By default, authentication is disabled when auth is commented out or not explicitly defined.  To take advantage of MongoDB’s internal authentication capabilities, uncomment the auth option by removing the # at the beginning of the line and set the value to true.
+
+If you enable authentication, create a user administrator with credentials for use on the database.
+    1. Run the mongo command to open the shell:
+
+`mongo`
+
+    2. By default, MongoDB connects to a database called test.  Before adding any users, create a database to store user data for authentication:
+
+`use admin`
+
+    3.  Use the following command to create an administrative user with the ability to create other users on any database.  For security, change mongo-admin and password to something secure.
+
+`db.createUser({user:”mongo-admin”, pwd: “password”, roles:[{role:”userAdminAnyDatabase”,db: “admin”}]})`
+
+Keep these credentials in a safe place for future reference.  The output will display all the information written to the database except the password:
+
+`Successfully added user: {`
+`"user" : "mongo-admin",`
+`"roles" : [{"role": "userAdminAnyDatabase", "db" : "admin" }]}'
+
+    4. Exit the mongo shell
+
+`quit()`
+
+    5.  Test your connection to MongoDB with the credentials created in Step 3, using the admin database for authentication: 
+
+`Mongo –u mongo-admin –p –-authenticationDatabase admin`
+
+The -u and -p --authenticationDatabase options in the above command are required in order to authenticate connections to the shell. Without authentication, the MongoDB shell can be accessed, but it will not allow connections to databases.  The mongo-admin user created in Step 3 is purely administrative based on the roles specified. It is defined as a user administrator for all databases, but does not have any database permissions itself. You may use it to create additional users and define their roles. If you are using multiple applications with MongoDB, set up different users with custom permissions for their corresponding databases.
+
+    6. As the mongo-admin user, create a new database to store regular user data for authentication.  The following example calls it user-data:
+
+`use user-data'
+
+Permissions for different databases are handled in separate roles objects.  The example in Step 7 creates the user, example-user, with read-only permissions for the user-data database.
+
+   7. Create a new, non-administrative user to enter test data.  Change both example-user and password to something relevant and secure.
+
+`db.createUser({user: "example-user", pwd: "password", roles:[{role: "read", db: "user-data"}, {role:"readWrite", db: "example-db"}]})`
+
+To create additional users, repeat Steps 6 and 7 as the administrative user, creating new usernames, passwords and roles by substituting the appropriate values.
+
+
+###Setup for Robomongo
+
 
 
 ### System Requirements
