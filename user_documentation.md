@@ -188,3 +188,19 @@ To create additional users, repeat Steps 6 and 7 as the administrative user, cre
 
 
 ###Setup for Robomongo
+Robomongo is a GUI MongoDB client which arguably makes MongoDB significantly more user friendly to work with.  First, download the installer from the following link:
+
+[https://download.robomongo.org/0.9.0/windows/robomongo-0.9.0-windows-x86_64-0786489.exe](https://download.robomongo.org/0.9.0/windows/robomongo-0.9.0-windows-x86_64-0786489.exe)
+
+Run the installer, accepting the user license agreement and selecting your preferred destination directory.  Once the installation is complete open the program.  You will be presented with a screen _similar _to the following: 
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Robomongo%20setup%201.png)
+
+NOTE: This screen shows a connection to a MongoDB which is externally hosted on a server.  By default, this option will not exist for you.  You will need to click the Create link above and then will be presented with the following:
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Robomongo%20setup%202.png)
+
+Here you can supply a user friendly name for your connection which you are setting up, as well as the address whether locally or externally hosted, and the required port number.  Once this has been setup click save, which closes the current dialogue box. Finish by clicking the Connect button to establish connection to your configured MongoDB. 
+Below, you can see that a configured MongoDB that is populated will display data in the leftmost panel of the Robomongo application. 
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Robomongo%20setup%203.png)
