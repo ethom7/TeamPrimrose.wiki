@@ -13,7 +13,27 @@ First, make sure that JDK is installed and “JAVA_HOME” variable is added as 
 1.	From the desktop, right click the Computer icon
 2.	Choose Properties from the context menu
 3.	Click the Advanced system settings link
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Maven%20setup%201.png)
+4.	Click Environment Variables.  In the section System Variables, find the JAVA_HOME environment variable if it exists.
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Maven%20setup%202.png)
+5.	If the variable does not exist click New and in the Edit System Variable (or New System Variable) window, specify the value of the JAVA_HOME environment variable and click OK to accept all changes.
 
+Second, you will need to download Apache Maven from the [official website](http://maven.apache.org/download.cgi). Download the zip file and then unzip it to the folder you want to install Maven into.  Note the path of the directory where it is installed as you will need this in the following step. 
+
+Third, you will need to add both M2_HOME and MAVEN_HOME variables in the Windows environment and have them point to your Maven folder.  These steps will be the same as checking the JAVA_HOME environment variable 
+
+1.	From the desktop, right click the Computer icon
+2.	Choose Properties from the context menu
+3.	Click the Advanced system settings link
+4.	Click Environment Variables.  In the section System Variables, click New and in the Edit System Variable (or New System Variable) window, specify the path of the M2_HOME and MAVEN_HOME variables as the path of the installation directory from the second step.  
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Maven%20setup%203.png)
+5.	Accept all changes by clicking OK
+
+Fourth, you will need to append the Maven bin folder - %M2_HOME%\bin.  Click on the variable Path within the System Variables section and click edit.  On the edit environment variable window, click New and simply add “%M2_HOME%\bin” without the quotes and click OK to accept all changes.
+
+![](https://github.com/ethom7/TeamPrimrose/blob/master/static/resources/Maven%20setup%204.png)
+
+The last step is to verify everything has been set up correctly.  Open the command prompt and run the command, “mvn –version” without the quotes.  The current Maven version will be displayed if configured correctly.  
 
 ### System Requirements
 
