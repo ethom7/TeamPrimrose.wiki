@@ -133,6 +133,7 @@ To use an alternate dbpath, specify the path in the configuration file (e.g. C:\
 `net start MongoDB`
 
 * **Stop or remove the MongoDB service as needed**
+
 To stop the MongoDB service, use the following command:
 
 `net stop MongoDB`
