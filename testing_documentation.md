@@ -28,7 +28,7 @@
 10 | 2.0.0 & 4.1.0 | Created user should be able to log into the application | Username: dapumpki Password: TeamPrimrose@2 | User dapumpki has been successfully logged in | Yes
 
 
-##User Service Teseting
+##User Service Testing
 
 **Test Case #** | **Requirement Tested** | **Rationale** | **Input(s)** | **Expected Outputs** | **Passed** 
 --- | --- | --- | --- | --- | --- | 
